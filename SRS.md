@@ -1,4 +1,4 @@
- Software Requirements Specification (SRS) for Telemedicine Website (TeleDoc)
+# Title: Software Requirements Specification (SRS) for Telemedicine Website (TeleDoc)
 
 
 Submitted to: 
