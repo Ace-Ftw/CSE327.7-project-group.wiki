@@ -1,4 +1,4 @@
-____# # Software Requirements Specification (SRS) for Telemedicine Website (TeleDoc)
+ Software Requirements Specification (SRS) for Telemedicine Website (TeleDoc)
 
 
 Submitted to: 
