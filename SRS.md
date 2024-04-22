@@ -1,6 +1,21 @@
 # # Software Requirements Specification (SRS) for Telemedicine Website (TeleDoc)
 
 
+Submitted to: 
+
+Dr. Md. Musfique Anwar,
+Department of Electrical and Computer Engineering North South University. 
+
+Course: CSE327
+
+Section: 07
+
+Submitted by: 
+
+
+
+
+
 
 1. Introduction 
 
