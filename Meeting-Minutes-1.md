@@ -12,7 +12,7 @@
 2.	Each team member will be assigned specific roles and responsibilities:
 
 	* Atanu (AT) will oversee front-end development using React.js.
-	* Rafi (RF) will handle back-end development using Node.js and database management using SQL.
+	* Rafi (RF) will handle backend development using PHP and database management using SQL.
 	* Rahat (RH) will manage API integration for the payment gateway and video calling service.
 	* Sohan (SH) will be responsible for ensuring compliance with non-functional requirements and overall project coordination.
 
