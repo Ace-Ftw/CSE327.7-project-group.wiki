@@ -25,17 +25,18 @@ This document provides an overview of the backend implementation for the Patient
 
 ## Directory Structure
 
-`/project-root`
-`|-- /app`
-`|   |-- /controllers`
-`|   |-- /models`
-`|   |-- /views`
-`|-- /config`
-`|-- /public`
-`|-- /tests`
-`|-- /vendor`
-`|-- index.php`
-`|-- .htaccess`
+/project-root
+|-- /app
+|   |-- /controllers
+|   |-- /models
+|   |-- /views
+|-- /config
+|-- /public
+|-- /tests
+|-- /vendor
+|-- index.php
+|-- .htaccess
+
 
 * /app/controllers: Contains the controller classes that handle HTTP requests and responses.
 * /app/models: Contains the model classes that interact with the database.
