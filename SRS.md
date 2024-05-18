@@ -91,7 +91,7 @@ Medicine Shop Owners: The website is an efficient platform for Medical Shop Owne
 
 ### 2.3 Operating Environment 
 
-We will use Hypertext Markup Language (HTML), Cascading Style Sheets (CSS), and JavaScript for the website’s front-end part. Besides these, Structured Query Language (SQL) has been used for database purposes. PHP was used as the backend programming language. The SSLCOMMERZ Application Programming Interface (API) powers the payment gateway. SSLCOMMERZ is the payment gateway merchants in Bangladesh use to accept online payments. Users can use credit cards, bank accounts, and other online banking to purchase online. The JITSI API is used for video-calling purposes. We will not use any hosting site or domain for our website. So, it can be accessible for anyone to run the project using localhost. 
+We will use React.js for the website’s front-end development, Node.js for the back-end, and SQL for database management. Besides these technologies, the SSLCOMMERZ Application Programming Interface (API) powers the payment gateway. SSLCOMMERZ is the payment gateway merchants in Bangladesh use to accept online payments. Users can use credit cards, bank accounts, and other online banking to purchase online. The JITSI API is used for video-calling purposes. We will not use any hosting site or domain for our website, so it can be accessible for anyone to run the project using localhost.
 
 ### 2.4 Constraints 
 
