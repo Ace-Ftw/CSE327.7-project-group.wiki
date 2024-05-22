@@ -11,7 +11,7 @@
 1.	The team has decided to use an Agile methodology for project management, with regular sprints and continuous communication to track progress and address any issues.
 2.	Each team member will be assigned specific roles and responsibilities:
 
-	* Atanu (AT) will oversee front-end development using React.js.
+	* Atanu (AT) will oversee front-end development using HTML.
 	* Rafi (RF) will handle backend development using PHP and database management using SQL.
 	* Rahat (RH) will manage API integration for the payment gateway and video calling service.
 	* Sohan (SH) will be responsible for ensuring compliance with non-functional requirements and overall project coordination.
