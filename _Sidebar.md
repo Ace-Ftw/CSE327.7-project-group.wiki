@@ -19,7 +19,6 @@ There is a wealth of tools available in the unittest module for creating and exe
 
 **User Authentication: **This checks if users can log in with correct and incorrect credentials.
 **Appointment Scheduling:** This ensures that appointments can be created and checks for conflicts.
-**Video Call Functionality:** This tests the initiation of video calls, including validation against non-existent appointments.
 **Prescription Management:** This ensures that prescriptions can be created and verifies patient validity.
 
 
