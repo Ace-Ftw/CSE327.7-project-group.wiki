@@ -39,11 +39,11 @@ The primary purpose of this telemedicine website is to ensure better patient tre
 
 ## 1.3 Intended Use 
 
-The system helps the patient find their required doctor and make an appointment with the doctor. Besides, this system will allow users to buy medicine through the online medicine shop and avail of the ambulance service. Most importantly, they can avail of these facilities while staying at home. Besides this, there will be a BMI calculator through which the user can easily calculate their BMI. 
+The system helps the patient find their required doctor and make an appointment with the doctor. Most importantly, they can avail of these facilities while staying at home. Besides this, there will be a BMI calculator through which the user can easily calculate their BMI. 
 
 ## 1.4 Product Scope 
 
-It is a telemedicine website, so there will be some facilities like doctor-patient consultation, online medicine service, online ambulance service, and a simple BMI calculator. Our main goal is to gather different telemedicine services into a single platform so that users can easily avail of these services while staying at home. 
+It is a telemedicine website, so there will be some facilities like doctor-patient consultation, and a simple BMI calculator. Our main goal is to gather different telemedicine services into a single platform so that users can easily avail of these services while staying at home. 
 
 ## 1.5 Risk Definitions 
 
@@ -66,17 +66,13 @@ Our web application will be an inter-communication platform for its users. Our t
 
 1.	Patients 
 2.	Doctors 
-3.	Ambulance Service Providers 
-4.	Medicine Shop Owners 
+
 
 Patients: Patients can register with the system and store personal information, such as name, email address, and contact number, in the database system. They can make appointments and consult with doctors through a real-time video-calling system. They can receive prescriptions from doctors in PDF format. They can also get emergency ambulance services and buy medicine from online medicine stores. 
 
 Doctors: Doctors can register with the system and store personal information, such as name, email address, contact number, qualification, medical specialties, etc., in the database. Doctors 
 can go live through video conferences to communicate with patients in real time. They can also write prescriptions and submit them to their patients' database. They can also see the patient appointment list. 
 
-Ambulance Service Providers: They can store information such as their name, contact no., and website link. 
-
-Medicine Shop Owners: They can store their product information, such as medicine name, unit price, etc., in the database. 
 
 ### 2.2 User Needs 
 
@@ -85,9 +81,6 @@ Patients: Patients need to get proper treatment. Our system provides a platform 
 Doctors: They can reach more patients through our system as our system will provide services like live streaming video. They can learn detailed information about their patients more smartly by accessing the patient ID, where their information is stored descriptively and briefly. So it will be easier for doctors to provide better treatment. As doctors can store their information, people can know about them through our system. They can also 
 write medical reports using our system; they do not need to worry about pen and paper. 
 
-Ambulance Service Providers: The website is an efficient platform for Ambulance Service Providers to promote their service. They can store their service information to reach and provide service to more people. 
-
-Medicine Shop Owners: The website is an efficient platform for Medical Shop Owners to promote their service. They can store their product information to reach many people and provide them to more people. 
 
 ### 2.3 Operating Environment 
 
@@ -212,16 +205,6 @@ Confirmation:
 3.	The user has to give the required information (height and weight). 
 4.	Click on ''Submit,'' and the calculated BMI value will be shown. 
 
-### 3.1.9. Functional Requirement 9
-
-Title: Ambulance Service 
-
-Description: As a user, I need emergency services such as ambulances to help myself in need. 
-
-Confirmation: 
-•	Users can have emergency services by clicking the emergency option in the web application. 
-•	The user can urgently communicate with the nearest pickup service, maintenance store to pick up his car, or ambulance service to transport a patient in every emergency. 
-•	Users can avail of the emergency service without any registration. 
 
 ## 3.2 Non-Functional Requirements
  
