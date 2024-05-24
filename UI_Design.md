@@ -10,3 +10,14 @@ Login
 
 
 ![445375903_1670075623735974_686695493214279984_n](https://github.com/Ace-Ftw/CSE327.7-project-group/assets/162736631/8debb907-3aa2-41ae-93f2-9bf4f75efa83)
+
+Login 
+
+![441316754_391180707252204_3762005998193335963_n](https://github.com/Ace-Ftw/CSE327.7-project-group/assets/162736631/86d5a413-15a8-48c2-aa1a-cfbc44cdd05d)
+
+
+Gallery
+![445687577_266759799796946_3595571706896022676_n](https://github.com/Ace-Ftw/CSE327.7-project-group/assets/162736631/4d086867-0828-4d37-bc1f-69783ce3246f)
+
+
+
